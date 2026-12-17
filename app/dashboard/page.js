@@ -282,7 +282,7 @@ const categories = new Set(
                 <h1 className="font-serif text-[44px] leading-[0.98] tracking-[-0.055em] text-[#17221D] sm:text-[56px] lg:text-[62px]">
                   Your Library,
 <br />
-<span className="text-[#B8C5A5]">
+<span className="text-[#526635]">
   Beautifully Organized.
 </span>
                 </h1>
