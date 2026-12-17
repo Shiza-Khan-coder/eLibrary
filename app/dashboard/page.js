@@ -107,11 +107,15 @@ const categories = new Set(
             className="group flex items-center gap-3"
           >
             <motion.div
-              whileHover={{ rotate: -6, scale: 1.04 }}
-              className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#17221D] text-[#D9E2C7] shadow-sm"
-            >
-              <BookOpen size={19} strokeWidth={1.8} />
-            </motion.div>
+  whileHover={{ rotate: -6, scale: 1.04 }}
+  className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-2xl bg-[#17221D] shadow-sm"
+>
+  <img
+    src="/elibrary-icon.png"
+    alt="eLibrary"
+    className="h-full w-full object-cover"
+  />
+</motion.div>
 
             <div className="text-left">
               <p className="text-[17px] font-semibold tracking-[-0.03em]">
@@ -276,11 +280,11 @@ const categories = new Set(
                 </motion.div>
 
                 <h1 className="font-serif text-[44px] leading-[0.98] tracking-[-0.055em] text-[#17221D] sm:text-[56px] lg:text-[62px]">
-                  Your library,
-                  <br />
-                  <span className="italic text-[#526246]">
-                    beautifully organized.
-                  </span>
+                  Your Library,
+<br />
+<span className="text-[#B8C5A5]">
+  Beautifully Organized.
+</span>
                 </h1>
 
                 <p className="mt-6 max-w-[400px] text-[15px] leading-7 text-[#687067]">
@@ -671,7 +675,7 @@ const categories = new Set(
           id="gallery-title"
           className="max-w-[340px] font-serif text-4xl leading-[1.02] tracking-[-0.035em] sm:text-5xl"
         >
-          The collection, on display
+          The Collection, on Display
         </h2>
         <p className="mt-4 max-w-[300px] text-sm leading-6 text-[#304A28]/75">
           Explore the collection and discover your next great read.
@@ -836,7 +840,7 @@ const categories = new Set(
           id="shelf-title"
           className="font-serif text-4xl leading-[1.02] tracking-[-0.035em] sm:text-5xl"
         >
-          Pull one off the shelf
+          Pull One Off the Shelf
         </h2>
         <p className="mt-3 max-w-md text-sm leading-6 text-[#E8EBD9]/70">
   Choose a book to explore its details and start reading online.
@@ -848,14 +852,14 @@ const categories = new Set(
         onClick={() => router.push("/books")}
         className="inline-flex w-fit items-center gap-2 border-b border-[#E8EBD9]/40 pb-1 text-sm transition-colors hover:border-[#E8EBD9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
       >
-        See the full library
+        See the Full Library
         <ArrowUpRight size={15} />
       </button>
     </div>
 
     {/* Shelf: a stack on mobile, standing books on desktop */}
     <fieldset className="relative mt-10 min-w-0">
-      <legend className="sr-only">Choose a book to open</legend>
+      <legend className="sr-only">Choose a Book to Open</legend>
 
       <div className="flex flex-col gap-1.5 lg:h-[420px] lg:flex-row lg:items-end">
         {(books.length ? books.slice(0, 7) : [{}]).map((book, index) => {
@@ -994,7 +998,7 @@ const categories = new Set(
       {/* Closing statement */}
       <div>
         <h2 className="max-w-md font-serif text-4xl leading-[1.08] tracking-[-0.03em] sm:text-5xl">
-          Discover stories. Keep knowledge close.
+          Discover Stories. Keep Knowledge Close.
         </h2>
         <p className="mt-5 max-w-sm text-sm leading-7 text-[#E8EBD9]/70">
   A quiet home for your books, your readers and every story worth
